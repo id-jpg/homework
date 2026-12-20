@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int n;
+    int n = 0;
 
     printf("Check whether your number is divisible by both 3 and 5: ");
     scanf("%d", &n);
